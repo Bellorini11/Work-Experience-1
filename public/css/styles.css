@@ -889,3 +889,7 @@ body.homepage {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* Contact form spam prevention */
+.contact-honeypot {
+  display: none;
+}
